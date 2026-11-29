@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project structure
+
+- Keep the home route thin: build page sections in reusable files under `src/components/`, and keep intro preference logic in a small tested helper under `src/lib/` so accessibility and session behavior remain easy to verify.
